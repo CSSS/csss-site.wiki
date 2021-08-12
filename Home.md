@@ -1,1 +1,1 @@
-Welcome to the csss-site wiki!
+Take a look at navigations. for any question, feel free to reach out to webmaster on [CSSS discord](discord.sfucsss.org) by doing `@CSSS Sys Admin | Webmaster ` or email the webmaster at `csss-webmaster@sfu.ca`
