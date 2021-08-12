@@ -1,2 +1,2 @@
-Website Setup
-Adding a Webpage
+* Website Setup
+* Adding a Webpage
