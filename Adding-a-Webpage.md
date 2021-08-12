@@ -1,1 +1,1 @@
-df
+[Adding a page for Events](https://github.com/CSSS/csss-site/wiki/Adding-an-Events-Page)
