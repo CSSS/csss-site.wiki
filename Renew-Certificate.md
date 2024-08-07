@@ -1,4 +1,4 @@
-Not sure why certbot service is not active, but I couldn't get it to automatically renew... every 90 days you have to
+Not sure why certbot service is not active, but I couldn't get it to automatically renew. Something is very broken / dependency hell... Anyways, every 90 days you have to
 
 ```sh
 ssh csss@sfucsss.org
