@@ -5,4 +5,6 @@ ssh csss@sfucsss.org
 sudo certbot renew
 ```
 
-Only admins have access ofc.
+Or else the sfucsss.org site will kaput...
+
+Only admins have access ofc
