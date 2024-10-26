@@ -2,6 +2,7 @@ Not sure why certbot service is not active, but I couldn't get it to automatical
 
 ```sh
 ssh csss@sfucsss.org
+# or ssh -o "IdentitiesOnly=yes" -i ~/.ssh/your_key csss@sfucsss.org
 sudo certbot renew
 ```
 
