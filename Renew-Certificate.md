@@ -4,6 +4,8 @@ Not sure why certbot service is not active, but I couldn't get it to automatical
 ssh csss@sfucsss.org
 # or ssh -o "IdentitiesOnly=yes" -i ~/.ssh/your_key csss@sfucsss.org
 sudo certbot renew
+# IMPORTANT!! otherwise the certificate will not be renewed
+sudo reboot
 ```
 
 Or else the sfucsss.org site will kaput...
